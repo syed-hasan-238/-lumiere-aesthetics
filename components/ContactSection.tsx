@@ -119,7 +119,7 @@ export default function ContactSection() {
                   className="font-inter font-light text-[13px]"
                   style={{ color: "rgba(245,240,235,0.5)" }}
                 >
-                  We'll be in touch within 24 hours.
+                  We&apos;ll be in touch within 24 hours.
                 </p>
               </div>
             ) : (
